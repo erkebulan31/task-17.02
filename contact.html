@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="container">
+  <div class="logo">Myteam</div>
+  <nav>
+    <a href="index.html" style="cursor: pointer;">home</a>
+  </nav>
+</header>
+
+<section class="container" style="padding:100px 0; text-align:center;">
+  <h1>Contact Us</h1>
+
+  <form id="contactForm" style="margin-top:40px; display:flex; flex-direction:column; width:400px; margin-inline:auto;">
+    <input type="text" placeholder="Your Name" required style="padding:10px; margin-bottom:15px;">
+    <input type="email" placeholder="Your Email" required style="padding:10px; margin-bottom:15px;">
+    <textarea placeholder="Message" required style="padding:10px; margin-bottom:15px;"></textarea>
+    <button type="submit" class="btn-dark">Send</button>
+  </form>
+
+  <p id="formMessage" style="margin-top:15px; font-weight:bold;"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
